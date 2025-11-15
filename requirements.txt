@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+requests
+passlib[bcrypt]
+python-dotenv
+authlib
+python-jose
+pytz
+
